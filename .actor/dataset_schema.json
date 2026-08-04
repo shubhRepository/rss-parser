@@ -1,0 +1,33 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+            "rssUrl": {
+                "type": "string"
+            },
+            "articlesCount": {
+                "type": "integer"
+            },
+            "articles": {
+                "type": "array"
+            }
+        }
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": [
+                    "rssUrl",
+                    "articlesCount",
+                    "articles"
+                ]
+            },
+            "display": {
+                "component": "table"
+            }
+        }
+    }
+}

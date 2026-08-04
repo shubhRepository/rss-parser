@@ -1,0 +1,14 @@
+{
+    "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+    "actorSpecification": 1,
+    "name": "rss-parser-actor",
+    "title": "RSS Feed Parser Actor",
+    "description": "Independent Apify Actor to download, parse, and send RSS feed articles via webhook.",
+    "version": "1.0",
+    "inputSchema": "./input_schema.json",
+    "outputSchema": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

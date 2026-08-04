@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "RSS Feed Articles Output",
+    "type": "object",
+    "properties": {
+        "dataset": {
+            "type": "string",
+            "title": "Dataset",
+            "description": "Parsed RSS items dataset",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

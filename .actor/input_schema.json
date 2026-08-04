@@ -1,0 +1,33 @@
+{
+    "title": "RSS Parser Actor Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "rssSourceId": {
+            "title": "RSS Source ID",
+            "type": "string",
+            "description": "Unique identifier of the RSS Source record in database.",
+            "editor": "textfield"
+        },
+        "rssUrl": {
+            "title": "RSS Feed URL",
+            "type": "string",
+            "description": "The direct RSS or Atom feed URL to fetch and parse.",
+            "editor": "textfield",
+            "prefill": "https://news.ycombinator.com/rss"
+        },
+        "webhookUrl": {
+            "title": "Webhook URL (Success)",
+            "type": "string",
+            "description": "Optional destination HTTP POST endpoint to deliver the parsed articles payload on success.",
+            "editor": "textfield"
+        },
+        "webhookFailUrl": {
+            "title": "Webhook Failure URL",
+            "type": "string",
+            "description": "Optional destination HTTP POST endpoint to deliver failure report when execution fails.",
+            "editor": "textfield"
+        }
+    },
+    "required": ["rssSourceId", "rssUrl"]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "rss-parser-actor",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Standalone Apify Actor for fetching, parsing, and delivering RSS/Atom feeds.",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "apify": "^3.7.0",
+        "rss-parser": "^3.13.0"
+    },
+    "devDependencies": {
+        "vitest": "^4.1.0"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "vitest run"
+    },
+    "author": "",
+    "license": "ISC"
+}
